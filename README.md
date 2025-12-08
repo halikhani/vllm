@@ -10,6 +10,8 @@
 Easy, fast, and cheap LLM serving for everyone
 </h3>
 
+> Note: This branch includes a local/experimental semantic router scaffold (HF embedder + classifiers with policy-driven target selection). It is not integrated into the upstream vLLM repo. See `vllm/router/instantiate.py` for a runnable example.
+
 <p align="center">
 | <a href="https://docs.vllm.ai"><b>Documentation</b></a> | <a href="https://blog.vllm.ai/"><b>Blog</b></a> | <a href="https://arxiv.org/abs/2309.06180"><b>Paper</b></a> | <a href="https://x.com/vllm_project"><b>Twitter/X</b></a> | <a href="https://discuss.vllm.ai"><b>User Forum</b></a> | <a href="https://slack.vllm.ai"><b>Developer Slack</b></a> |
 </p>
@@ -20,6 +22,8 @@ Join us at the [PyTorch Conference, October 22-23](https://events.linuxfoundatio
 ---
 
 *Latest News* 🔥
+
+- [2025/12] Added a lightweight semantic router scaffold (local/experimental, not integrated into the upstream vLLM repo). See `vllm/router/instantiate.py` for a runnable example.
 
 - [2025/11] We hosted [vLLM Bangkok Meetup](https://luma.com/v0f647nv). We explored vLLM and LMCache inference and low-resource language adaptation with speakers from Embedded LLM, AMD, and Red Hat. Please find the meetup slides [here](https://drive.google.com/drive/folders/1H0DS57F8HQ5q3kSOSoRmucPJWL3E0A_X?usp=sharing).
 - [2025/11] We hosted [the first vLLM Europe Meetup in Zurich](https://luma.com/0gls27kb) focused on quantization, distributed inference, and reinforcement learning at scale with speakers from Mistral, IBM, and Red Hat. Please find the meetup slides [here](https://docs.google.com/presentation/d/1UC9PTLCHYXQpOmJDSFg6Sljra3iVXzc09DeEI7dnxMc/edit?usp=sharing) and recording [here](https://www.youtube.com/watch?v=6m6ZE6yVEDI)
